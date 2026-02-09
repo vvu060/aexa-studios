@@ -1,11 +1,11 @@
-import { socialImgs } from "../constants";
+import { socialImgs, footerContent } from "../constants";
 
 const Footer = () => {
   return (
     <footer className="footer">
       <div className="footer-container">
         <div className="flex flex-col justify-center">
-          <p>Terms & Conditions</p>
+          <p>{footerContent.terms}</p>
         </div>
         <div className="socials">
           {socialImgs.map((socialImg, index) => (
@@ -16,7 +16,7 @@ const Footer = () => {
         </div>
         <div className="flex flex-col justify-center">
           <p className="text-center md:text-end">
-            © {new Date().getFullYear()} Adrian Hajdin. All rights reserved.
+            {footerContent.copyright}
           </p>
         </div>
       </div>

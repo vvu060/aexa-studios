@@ -3,7 +3,7 @@ import gsap from "gsap";
 
 import AnimatedCounter from "../components/AnimatedCounter";
 import Button from "../components/Button";
-import { words } from "../constants";
+import { words, heroContent } from "../constants";
 import HeroExperience from "../components/models/hero_models/HeroExperience";
 
 const Hero = () => {
@@ -50,13 +50,12 @@ const Hero = () => {
               <h1>that Deliver Results</h1>
             </div>
 
-            <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">
-              Hi, I’m Adrian, a developer based in Croatia with a passion for
-              code.
+            <p className="text-white-50 md:text-xl relative z-10 pointer-events-none max-w-2xl">
+              {heroContent.subtext}
             </p>
 
             <Button
-              text="See My Work"
+              text={heroContent.buttonText}
               className="md:w-80 md:h-16 w-60 h-12"
               id="counter"
             />

@@ -1,4 +1,4 @@
-import { testimonials } from "../constants";
+import { testimonials, testimonialContent } from "../constants";
 import TitleHeader from "../components/TitleHeader";
 import GlowCard from "../components/GlowCard";
 
@@ -7,8 +7,8 @@ const Testimonials = () => {
     <section id="testimonials" className="flex-center section-padding">
       <div className="w-full h-full md:px-10 px-5">
         <TitleHeader
-          title="What People Say About Me?"
-          sub="⭐️ Customer feedback highlights"
+          title={testimonialContent.title}
+          sub={testimonialContent.sub}
         />
 
         <div className="lg:columns-3 md:columns-2 columns-1 mt-16">

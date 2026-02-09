@@ -1,6 +1,6 @@
 import { useRef } from "react";
 
-const GlowCard = ({ card, index, children }) => {
+const GlowCard = ({ card, index, children, showStars = true }) => {
   // refs for all the cards
   const cardRefs = useRef([]);
 
@@ -21,7 +21,7 @@ const GlowCard = ({ card, index, children }) => {
     // adjust the angle so that it's between 0 and 360
     angle = (angle + 360) % 360;
 
-    // set the angle as a CSS variable
+    // set the angle as CSS variable
     card.style.setProperty("--start", angle + 60);
   };
 
@@ -33,11 +33,13 @@ const GlowCard = ({ card, index, children }) => {
       className="card card-border timeline-card rounded-xl p-10 mb-5 break-inside-avoid-column"
     >
       <div className="glow"></div>
-      <div className="flex items-center gap-1 mb-5">
-        {Array.from({ length: 5 }, (_, i) => (
-          <img key={i} src="/images/star.png" alt="star" className="size-5" />
-        ))}
-      </div>
+      {showStars && (
+        <div className="flex items-center gap-1 mb-5">
+          {Array.from({ length: 5 }, (_, i) => (
+            <img key={i} src="/images/star.png" alt="star" className="size-5" />
+          ))}
+        </div>
+      )}
       <div className="mb-5">
         <p className="text-white-50 text-lg">{card.review}</p>
       </div>

@@ -18,14 +18,14 @@ const navLinks = [
 ];
 
 const words = [
-  { text: "Ideas", imgPath: "/images/ideas.svg" },
-  { text: "Concepts", imgPath: "/images/concepts.svg" },
-  { text: "Designs", imgPath: "/images/designs.svg" },
-  { text: "Code", imgPath: "/images/code.svg" },
-  { text: "Ideas", imgPath: "/images/ideas.svg" },
-  { text: "Concepts", imgPath: "/images/concepts.svg" },
-  { text: "Designs", imgPath: "/images/designs.svg" },
-  { text: "Code", imgPath: "/images/code.svg" },
+  { text: "Design", imgPath: "/images/designs.svg" },
+  { text: "Development", imgPath: "/images/code.svg" },
+  { text: "Automation", imgPath: "/images/concepts.svg" },
+  { text: "Integration", imgPath: "/images/ideas.svg" },
+  { text: "Design", imgPath: "/images/designs.svg" },
+  { text: "Development", imgPath: "/images/code.svg" },
+  { text: "Automation", imgPath: "/images/concepts.svg" },
+  { text: "Integration", imgPath: "/images/ideas.svg" },
 ];
 
 const counterItems = [
@@ -76,16 +76,19 @@ const abilities = [
     imgPath: "/images/seo.png",
     title: "Quality Focus",
     desc: "Delivering high-quality results while maintaining attention to every detail.",
+    color: "#3B82F6", // Blue
   },
   {
     imgPath: "/images/chat.png",
     title: "Reliable Communication",
     desc: "Keeping you updated at every step to ensure transparency and clarity.",
+    color: "#10B981", // Emerald
   },
   {
     imgPath: "/images/time.png",
     title: "On-Time Delivery",
     desc: "Making sure projects are completed on schedule, with quality & attention to detail.",
+    color: "#F59E0B", // Amber
   },
 ];
 
@@ -114,31 +117,31 @@ const techStackImgs = [
 
 const techStackIcons = [
   {
-    name: "React Developer",
+    name: "Modern Web Architecture",
     modelPath: "/models/react_logo-transformed.glb",
     scale: 1,
     rotation: [0, 0, 0],
   },
   {
-    name: "Python Developer",
+    name: "AI & Automation",
     modelPath: "/models/python-transformed.glb",
     scale: 0.8,
     rotation: [0, 0, 0],
   },
   {
-    name: "Backend Developer",
+    name: "Scalable Backend",
     modelPath: "/models/node-transformed.glb",
     scale: 5,
     rotation: [0, -Math.PI / 2, 0],
   },
   {
-    name: "Interactive Developer",
+    name: "Immersive Experiences",
     modelPath: "/models/three.js-transformed.glb",
     scale: 0.05,
     rotation: [0, 0, 0],
   },
   {
-    name: "Project Manager",
+    name: "DevOps & Workflows",
     modelPath: "/models/git-svg-transformed.glb",
     scale: 0.05,
     rotation: [0, -Math.PI / 4, 0],
@@ -147,39 +150,51 @@ const techStackIcons = [
 
 const expCards = [
   {
-    review: "Adrian brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
+    review: "Driving GenAI innovations and shaping user experiences for 200M+ users across global platforms.",
     imgPath: "/images/exp1.png",
     logoPath: "/images/logo1.png",
-    title: "Frontend Developer",
-    date: "January 2023 - Present",
+    title: "Senior Engineer @ ThoughtFocus",
+    date: "June 2025 - Present",
     responsibilities: [
-      "Developed and maintained user-facing features for the Hostinger website.",
-      "Collaborated closely with UI/UX designers to ensure seamless user experiences.",
-      "Optimized web applications for maximum speed and scalability.",
+      "Leading GenAI initiatives and shaping user experience strategies for massive user bases.",
+      "Specializing in React, JavaScript, and UI/UX to deliver cutting-edge digital solutions.",
+      "Driving technical excellence and innovation in generative AI applications.",
     ],
   },
   {
-    review: "Adrian’s contributions to Docker's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
+    review: "Delivered scalable solutions for industry giants like Dream11 and Disney+, reaching millions of users.",
     imgPath: "/images/exp2.png",
     logoPath: "/images/logo2.png",
-    title: "Full Stack Developer",
-    date: "June 2020 - December 2023",
+    title: "Software Developer @ Proximity Works",
+    date: "Jan 2022 - March 2025",
     responsibilities: [
-      "Led the development of Docker's web applications, focusing on scalability.",
-      "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
-      "Contributed to open-source projects that were used with the Docker ecosystem.",
+      "Built critical React Native features for Dream11's IPL 2024 Manager Mode (3M+ entries).",
+      "Developed 25+ components for Disney+ TV/Console apps serving 150M subscribers.",
+      "Created GenAI-powered documentation tools and browser extensions.",
     ],
   },
   {
-    review: "Adrian’s work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.",
+    review: "Instrumental in the success of the Tata Steel e-commerce platform, contributing to significant revenue growth.",
     imgPath: "/images/exp3.png",
     logoPath: "/images/logo3.png",
-    title: "React Native Developer",
-    date: "March 2019 - May 2020",
+    title: "Software Engineer @ Terralogic Inc.",
+    date: "Dec 2020 - Jan 2022",
     responsibilities: [
-      "Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
-      "Improved app performance and user experience through code optimization and testing.",
-      "Coordinated with the product team to implement features based on feedback.",
+      "Implemented 60+ REST APIs for a high-revenue e-commerce platform.",
+      "Managed development teams and resolved critical production issues.",
+      "Contributed to a platform generating Rs 2,240 crore in annual revenue.",
+    ],
+  },
+  {
+    review: "Provided critical production support and automation for high-pressure financial trading systems.",
+    imgPath: "/images/exp1.png",
+    logoPath: "/images/logo1.png",
+    title: "App Dev Analyst @ Accenture",
+    date: "Aug 2015 - Jan 2019",
+    responsibilities: [
+      "Maintained 95% SLA for Société Générale's high-pressure trading application.",
+      "Developed Linux/Python automation scripts reducing customer complaints by 20%.",
+      "Resolved complex SQL and Linux-based production issues efficiently.",
     ],
   },
 ];
@@ -204,42 +219,42 @@ const testimonials = [
     name: "Esther Howard",
     mentions: "@estherhoward",
     review:
-      "I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.",
+      "I can’t say enough good things about Aexa Studios. They were able to take our complex project requirements and turn them into a seamless, functional website. Their problem-solving abilities are outstanding.",
     imgPath: "/images/client1.png",
   },
   {
     name: "Wade Warren",
     mentions: "@wadewarren",
     review:
-      "Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.",
+      "Working with Aexa Studios was a fantastic experience. They transformed our outdated website into a modern, user-friendly platform. Their attention to detail and commitment to quality are unmatched. Highly recommend them for any web dev projects.",
     imgPath: "/images/client3.png",
   },
   {
     name: "Guy Hawkins",
     mentions: "@guyhawkins",
     review:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
+      "Collaborating with Aexa Studios was an absolute pleasure. Their professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. The team's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Aexa Studios is the ideal partner.",
     imgPath: "/images/client2.png",
   },
   {
     name: "Marvin McKinney",
     mentions: "@marvinmckinney",
     review:
-      "Adrian was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.",
+      "Aexa Studios was a pleasure to work with. They turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.",
     imgPath: "/images/client5.png",
   },
   {
     name: "Floyd Miles",
     mentions: "@floydmiles",
     review:
-      "Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional!",
+      "The expertise at Aexa Studios in web development is truly impressive. They delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. They are true professionals!",
     imgPath: "/images/client4.png",
   },
   {
     name: "Albert Flores",
     mentions: "@albertflores",
     review:
-      "Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend and backend dev are top-notch.",
+      "Aexa Studios was a pleasure to work with. They understood our requirements perfectly and delivered a website that exceeded our expectations. Their skills in both frontend and backend dev are top-notch.",
     imgPath: "/images/client6.png",
   },
 ];
@@ -263,6 +278,69 @@ const socialImgs = [
   },
 ];
 
+const heroContent = {
+  greeting: "Welcome to Aexa Studios",
+  subtext: "We build high-performance websites and intelligent automations, transforming complex needs into seamless digital realities.",
+  buttonText: "Explore Our Work",
+};
+
+const footerContent = {
+  copyright: `© ${new Date().getFullYear()} Aexa Studios. All rights reserved.`,
+  terms: "Terms & Conditions",
+};
+
+const experienceContent = {
+  title: "A Decade of Expertise",
+  sub: "💼 Our Legacy of Innovation",
+};
+
+const processContent = {
+  title: "Our Process",
+  sub: "🚀 From Concept to Automation",
+};
+
+const processSteps = [
+  {
+    title: "Discovery",
+    desc: "We dive deep into your business goals to understand the core challenges.",
+    icon: "/images/ideas.svg",
+    color: "#8B5CF6", // Violet
+  },
+  {
+    title: "Design",
+    desc: "We craft intuitive, stunning designs that align with your brand identity.",
+    icon: "/images/designs.svg",
+    color: "#EC4899", // Pink
+  },
+  {
+    title: "Development",
+    desc: "We build robust, scalable solutions using the latest technologies.",
+    icon: "/images/code.svg",
+    color: "#3B82F6", // Blue
+  },
+  {
+    title: "Automation",
+    desc: "We integrate smart workflows to streamline your operations and save time.",
+    icon: "/images/concepts.svg",
+    color: "#10B981", // Emerald
+  },
+];
+
+const testimonialContent = {
+  title: "What People Say About Us?",
+  sub: "⭐️ Client feedback highlights",
+};
+
+const contactContent = {
+  title: "Get in Touch – Let’s Connect",
+  sub: "💬 Have questions or ideas? Let’s talk! 🚀",
+  placeholderName: "What’s your name?",
+  placeholderEmail: "What’s your email address?",
+  placeholderMessage: "How can we help you?",
+  buttonText: "Send Message",
+  buttonTextSending: "Sending...",
+};
+
 export {
   words,
   abilities,
@@ -275,4 +353,11 @@ export {
   techStackIcons,
   techStackImgs,
   navLinks,
+  heroContent,
+  footerContent,
+  experienceContent,
+  processContent,
+  processSteps,
+  testimonialContent,
+  contactContent,
 };
